@@ -1,0 +1,12 @@
+IMÁGENES DE LA CARÁTULA (assets/ui/)
+
+1) sello.png  -> sello/logo de la institución.
+   PNG con fondo transparente. Si no existe, se muestra un círculo con la palabra "SELLO".
+
+2) logo_juego.png  -> logo del juego (OPCIONAL, aún por crear).
+   PNG con fondo transparente, horizontal (por ejemplo 800 x 300 px).
+   Si no existe, la carátula muestra el logo de texto "CHEM LAB".
+
+Textos (institución, asignatura y temas) se editan al inicio de:
+  core/src/main/java/com/chemlab/game/pantallas/SplashScreen.java
+  -> NOMBRE_INSTITUCION, DETALLE_INSTITUCION, ASIGNATURA, GRADO, TEMAS
